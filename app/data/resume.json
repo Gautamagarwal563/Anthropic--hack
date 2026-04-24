@@ -1,0 +1,33 @@
+{
+  "headline": "CS Junior at UMD building AI agent products; solo-shipped 4 apps in the last 6 months.",
+  "skills": ["TypeScript", "Python", "Next.js", "React", "Node.js", "Claude/OpenAI APIs", "Postgres", "Vercel", "iOS (Swift/SwiftUI)"],
+  "experience": [
+    {
+      "title": "Founder",
+      "org": "OpenClaw (AI automation agency)",
+      "dates": "2026-present",
+      "bullets": [
+        "Built WhatsApp + email ingestion pipeline for SMB service businesses",
+        "Shipped a $19/yr funnel stack; signed first 2 HVAC clients off a $100 ad spend"
+      ]
+    },
+    {
+      "title": "Solo Developer",
+      "org": "Rekawl (AI read-later iOS app)",
+      "dates": "2026-present",
+      "bullets": [
+        "Native Swift/SwiftUI, share extension, Framer-style onboarding",
+        "Claude backend for summaries; TestFlight beta with 120 users"
+      ]
+    },
+    {
+      "title": "Stock pitch finalist",
+      "org": "Perplexity Intercollegiate Stock Pitch",
+      "dates": "April 2026",
+      "bullets": [
+        "Built 10-section interactive HTML equity research asset on MU (LONG)"
+      ]
+    }
+  ],
+  "projects": ["OpenClaw", "Rekawl", "Syndic8 (agent-to-agent marketplace)", "Personal OS"]
+}

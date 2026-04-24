@@ -1,0 +1,15 @@
+{
+  "name": "Gautam Agarwal",
+  "phone": "+1XXXXXXXXXX",
+  "appleId": "gautamagarwal@startupshell.org",
+  "year": "Junior",
+  "major": "Computer Science",
+  "college": "University of Maryland, College Park",
+  "gpa": 3.6,
+  "interests": ["AI agents", "full-stack", "entrepreneurship", "voice interfaces"],
+  "careerGoals": "Building my own AI startup after graduation; wants a sharp engineering summer internship in the meantime.",
+  "memory": [
+    "Prefers Opus 4.7 for planning, Sonnet 4.6 for demos.",
+    "Runs a bootstrapped AI agency on the side."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "assignments": [
+    {
+      "course": "CMSC414",
+      "title": "Project 2: Web Attacker",
+      "type": "project",
+      "dueISO": "2026-04-25T23:59:00-04:00",
+      "dueHuman": "Friday 11:59 PM (tomorrow)",
+      "status": "in_progress",
+      "estHours": 6,
+      "notes": "Last two submissions were late. Don't repeat."
+    },
+    {
+      "course": "CMSC421",
+      "title": "HW5 — Search & Planning",
+      "type": "homework",
+      "dueISO": "2026-04-28T23:59:00-04:00",
+      "dueHuman": "Monday 11:59 PM",
+      "status": "not_started",
+      "estHours": 4
+    },
+    {
+      "course": "CMSC422",
+      "title": "Midterm 2",
+      "type": "exam",
+      "dueISO": "2026-04-30T15:30:00-04:00",
+      "dueHuman": "Wednesday Apr 30, 3:30 PM (in class)",
+      "status": "studying",
+      "estHours": 8,
+      "notes": "Covers: SVMs, kernels, neural nets, backprop."
+    },
+    {
+      "course": "BMGT367",
+      "title": "Team pitch deck",
+      "type": "project",
+      "dueISO": "2026-05-02T17:00:00-04:00",
+      "dueHuman": "Saturday May 2, 5 PM",
+      "status": "not_started",
+      "estHours": 3
+    }
+  ]
+}

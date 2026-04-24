@@ -1,0 +1,37 @@
+{
+  "semester": "Spring 2026",
+  "classes": [
+    {
+      "code": "CMSC414",
+      "name": "Computer & Network Security",
+      "days": ["Mon", "Wed", "Fri"],
+      "time": "11:00 AM – 11:50 AM",
+      "room": "IRB 0324",
+      "professor": "Dave Levin"
+    },
+    {
+      "code": "CMSC421",
+      "name": "Intro to Artificial Intelligence",
+      "days": ["Tue", "Thu"],
+      "time": "2:00 PM – 3:15 PM",
+      "room": "CSI 1115",
+      "professor": "Don Perlis"
+    },
+    {
+      "code": "CMSC422",
+      "name": "Intro to Machine Learning",
+      "days": ["Mon", "Wed"],
+      "time": "3:30 PM – 4:45 PM",
+      "room": "CSI 1121",
+      "professor": "John Dickerson"
+    },
+    {
+      "code": "BMGT367",
+      "name": "Creativity & Business Innovation",
+      "days": ["Tue", "Thu"],
+      "time": "12:30 PM – 1:45 PM",
+      "room": "VMH 1303",
+      "professor": "Oliver Schlake"
+    }
+  ]
+}

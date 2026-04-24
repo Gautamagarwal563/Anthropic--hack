@@ -1,0 +1,44 @@
+{
+  "jobs": [
+    {
+      "title": "AI Engineer Intern",
+      "company": "Scale AI",
+      "location": "Remote / SF",
+      "tags": ["ai-agents", "python", "typescript"],
+      "pay": "$55/hr",
+      "why": "Matches agent framework work on Syndic8; Scale's agent team is shipping tool-use products."
+    },
+    {
+      "title": "Software Engineer Intern",
+      "company": "Anthropic",
+      "location": "SF",
+      "tags": ["typescript", "react", "api"],
+      "pay": "$60/hr",
+      "why": "You know the Claude API stack intimately; they value students who ship AI products."
+    },
+    {
+      "title": "Full-Stack Intern",
+      "company": "Vercel",
+      "location": "Remote",
+      "tags": ["nextjs", "typescript", "ai-sdk"],
+      "pay": "$50/hr",
+      "why": "Your Next.js + AI SDK fluency is their core stack."
+    },
+    {
+      "title": "Agent Eng Intern",
+      "company": "Browser Use",
+      "location": "Remote",
+      "tags": ["python", "playwright", "agents"],
+      "pay": "$45/hr",
+      "why": "You're already building browser-driving agents; YC W25 team, small bar for founders."
+    },
+    {
+      "title": "AI PM Intern",
+      "company": "Notion",
+      "location": "SF / NYC",
+      "tags": ["pm", "ai", "product"],
+      "pay": "$45/hr",
+      "why": "Your solo-shipped apps + pitch-deck fluency lean PM-adjacent."
+    }
+  ]
+}

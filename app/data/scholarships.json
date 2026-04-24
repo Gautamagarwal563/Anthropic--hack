@@ -1,0 +1,53 @@
+{
+  "scholarships": [
+    {
+      "name": "Banneker/Key Scholarship",
+      "for": ["merit", "high-achieving UMD students"],
+      "amount": "Full tuition + housing",
+      "deadline": "Incoming freshmen only",
+      "url": "https://admissions.umd.edu/finance/scholarships"
+    },
+    {
+      "name": "President's Scholarship",
+      "for": ["merit"],
+      "amount": "Up to $8,000/year",
+      "deadline": "Automatic for admitted students",
+      "url": "https://admissions.umd.edu/finance/scholarships"
+    },
+    {
+      "name": "Incentive Awards Program",
+      "for": ["first-gen", "DC/PG County residents", "financial need"],
+      "amount": "Full tuition",
+      "deadline": "Rolling — apply via IAP office",
+      "url": "https://iap.umd.edu"
+    },
+    {
+      "name": "CMNS Dean's Scholarship",
+      "for": ["CS", "math", "sciences", "merit"],
+      "amount": "$2,000–$5,000/year",
+      "deadline": "February annually",
+      "url": "https://cmns.umd.edu/undergraduate/scholarships"
+    },
+    {
+      "name": "Jane C. Wright Minority Engineering Scholarship",
+      "for": ["underrepresented minorities in engineering", "CS"],
+      "amount": "$1,000–$3,000",
+      "deadline": "March",
+      "url": "https://eng.umd.edu/scholarships"
+    },
+    {
+      "name": "Do The Write Thing",
+      "for": ["essay contest", "all majors"],
+      "amount": "$500",
+      "deadline": "October",
+      "url": "https://writing.umd.edu"
+    },
+    {
+      "name": "Entrepreneurship Scholarship (Dingman Center)",
+      "for": ["student founders", "startups"],
+      "amount": "$2,500",
+      "deadline": "November",
+      "url": "https://dingman.umd.edu"
+    }
+  ]
+}

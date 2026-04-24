@@ -1,0 +1,85 @@
+{
+  "resources": [
+    {
+      "id": "caps",
+      "name": "UMD Counseling Center (CAPS)",
+      "for": ["stress", "burnout", "anxiety", "mental health", "therapy", "overwhelmed"],
+      "location": "Shoemaker Building",
+      "contact": "(301) 314-7651",
+      "url": "https://counseling.umd.edu",
+      "cost": "Free for students",
+      "wait": "Walk-in crisis hours: Mon–Fri 10:15 AM–3 PM"
+    },
+    {
+      "id": "health",
+      "name": "University Health Center",
+      "for": ["sick", "doctor", "prescription", "flu", "covid", "injury"],
+      "location": "Campus Dr, next to Stamp",
+      "contact": "(301) 314-8180",
+      "url": "https://health.umd.edu",
+      "cost": "Covered by UMD health fee",
+      "wait": "Same-day appointments common"
+    },
+    {
+      "id": "financial_aid",
+      "name": "Office of Student Financial Aid",
+      "for": ["FAFSA", "scholarships", "loans", "grants", "financial aid", "tuition"],
+      "location": "Lee Building 0102",
+      "contact": "(301) 314-9000",
+      "url": "https://financialaid.umd.edu",
+      "cost": "Free",
+      "wait": "Walk-in hours; email faster"
+    },
+    {
+      "id": "career",
+      "name": "University Career Center",
+      "for": ["jobs", "internships", "resume review", "interview prep", "career fair", "handshake"],
+      "location": "Hornbake Library, 3rd floor",
+      "contact": "(301) 314-7225",
+      "url": "https://careers.umd.edu",
+      "cost": "Free",
+      "wait": "Drop-in hours Tue/Thu 1–4 PM"
+    },
+    {
+      "id": "writing_center",
+      "name": "Writing Center",
+      "for": ["essay", "writing", "paper", "cover letter", "personal statement"],
+      "location": "Tawes Hall",
+      "contact": "(301) 405-3785",
+      "url": "https://english.umd.edu/writingcenter",
+      "cost": "Free",
+      "wait": "30-min appointments, book online"
+    },
+    {
+      "id": "dss",
+      "name": "Accessibility & Disability Service",
+      "for": ["ADHD", "accommodations", "disability", "neurodivergent", "extended time", "notes"],
+      "location": "0106 Shoemaker",
+      "contact": "(301) 314-7682",
+      "url": "https://counseling.umd.edu/ads",
+      "cost": "Free"
+    },
+    {
+      "id": "startupshell",
+      "name": "Startup Shell",
+      "for": ["startup", "cofounder", "build", "side project", "entrepreneurship"],
+      "location": "Van Munching Hall basement",
+      "url": "https://startupshell.org",
+      "cost": "Free with membership"
+    },
+    {
+      "id": "testudo",
+      "name": "Testudo (student portal)",
+      "for": ["registration", "transcript", "schedule", "holds", "degree audit"],
+      "url": "https://app.testudo.umd.edu",
+      "cost": "Free"
+    },
+    {
+      "id": "elms",
+      "name": "ELMS / Canvas",
+      "for": ["grades", "assignments", "course materials", "canvas"],
+      "url": "https://umd.instructure.com",
+      "cost": "Free"
+    }
+  ]
+}
