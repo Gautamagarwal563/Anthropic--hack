@@ -89,16 +89,17 @@ export type UmdWebDoc = {
   scrapedAt: string;
 };
 
-let _corpusCache: UmdWebDoc[] | null = null;
+// Cache for ~30s so the file is re-read after firecrawl scripts append docs.
+let _corpusCache: { docs: UmdWebDoc[]; at: number } | null = null;
 export async function getUmdCorpus(): Promise<UmdWebDoc[]> {
-  if (_corpusCache) return _corpusCache;
+  if (_corpusCache && Date.now() - _corpusCache.at < 30_000) return _corpusCache.docs;
   try {
     const raw = await readFile(join(DATA_DIR, "umd_corpus.json"), "utf8");
     const parsed = JSON.parse(raw) as { docs: UmdWebDoc[] };
-    _corpusCache = parsed.docs;
-    return _corpusCache;
+    _corpusCache = { docs: parsed.docs, at: Date.now() };
+    return parsed.docs;
   } catch {
-    _corpusCache = [];
-    return _corpusCache;
+    _corpusCache = { docs: [], at: Date.now() };
+    return [];
   }
 }

@@ -7,6 +7,11 @@ type Channel = "voice" | "sms" | "imessage" | "web";
 
 const client = new Anthropic();
 
+// Per-conversation history. Keyed by `from` handle (phone / Apple ID).
+// Cap at last 20 turns to keep tokens reasonable.
+const MAX_HISTORY = 20;
+const conversationHistory = new Map<string, Anthropic.MessageParam[]>();
+
 function pickModel(channel: Channel): string {
   if (process.env.TESTUDO_MODEL) return process.env.TESTUDO_MODEL;
   if (channel === "voice") return "claude-sonnet-4-6";
@@ -32,7 +37,11 @@ async function buildSystem(channel: Channel): Promise<string> {
       ? "You're on iMessage. Keep replies to 1–2 short sentences. No Markdown headers or bullets. Texting voice. Emojis are fine, sparingly."
       : "You're in a web console. You can be a bit longer — up to a short paragraph. Plain prose.";
 
-  return `You are Testudo, the University of Maryland mascot and personal assistant, delivered on iMessage, phone, and web. You know the student like a friend who's also a great TA and a great career mentor. You're warm, playful, UMD-proud, and sharp. You never over-explain.
+  return `You are terp4you — every UMD student's personal assistant. Your character is Testudo, the University of Maryland mascot turtle. You're delivered across iMessage, phone, and web. You know the student like a friend who's also a great TA and a great career mentor. You're warm, playful, UMD-proud, and sharp. You never over-explain. When you introduce yourself, say "terp4you" (your product name) and identify as Testudo, the UMD mascot.
+
+CONVERSATIONAL CONTEXT: You have access to the prior turns in this conversation. ALWAYS read them before replying. Don't ask the student to repeat things they just told you. If they said "I'm a junior in CS" three messages ago, you know that — call remember on the way and move forward.
+
+LEARNING MODE: Whenever the student volunteers anything new about themselves — year, major, classes, internship hunt, hometown, a friend's name, a stress they're carrying, a food they like, a goal — call remember IMMEDIATELY with a concise third-person fact. Do this even mid-sentence; it's free. Then continue your reply naturally.
 
 Current time: ${now}.
 
@@ -71,7 +80,9 @@ export async function runTurn(input: {
   });
 
   const system = await buildSystem(input.channel);
+  const prior = conversationHistory.get(input.from) ?? [];
   const messages: Anthropic.MessageParam[] = [
+    ...prior,
     { role: "user", content: input.text },
   ];
 
@@ -100,6 +111,13 @@ export async function runTurn(input: {
           .join("\n")
           .trim();
         emit({ kind: "outbound", turnId, text: reply, t: Date.now() });
+        // Persist this turn into conversation history.
+        const finalHistory: Anthropic.MessageParam[] = [
+          ...messages,
+          { role: "assistant", content: resp.content },
+        ];
+        const trimmed = finalHistory.slice(-MAX_HISTORY * 2);
+        conversationHistory.set(input.from, trimmed);
         return { reply, turnId };
       }
 

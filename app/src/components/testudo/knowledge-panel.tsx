@@ -48,7 +48,7 @@ export function KnowledgePanel({
       <div className="border-b border-white/10 px-4 py-3">
         <div className="flex items-center gap-2 text-sm font-semibold text-white">
           <Sparkles className="size-4 text-amber-300" />
-          What Testudo knows
+          What terp4you knows
         </div>
         <div className="mt-0.5 text-xs text-white/40">
           context injected into every turn
@@ -169,7 +169,7 @@ export function KnowledgePanel({
             <AnimatePresence initial={false}>
               {memory.length === 0 && (
                 <div className="text-white/40 italic">
-                  Testudo hasn't learned anything about you yet.
+                  terp4you hasn't learned anything about you yet.
                 </div>
               )}
               {memory.map((m, i) => (

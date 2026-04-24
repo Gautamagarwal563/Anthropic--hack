@@ -68,7 +68,7 @@ export function DashboardClient({
           </div>
           <div>
             <div className="flex items-center gap-2">
-              <h1 className="text-lg font-semibold text-white">Testudo</h1>
+              <h1 className="text-lg font-semibold text-white">terp4you</h1>
               <span className="rounded-full border border-white/15 bg-white/5 px-2 py-0.5 text-[10px] uppercase tracking-wider text-white/70">
                 UMD × Anthropic · Live
               </span>
@@ -128,7 +128,7 @@ export function DashboardClient({
                     Waiting for the first message…
                   </div>
                   <div className="mt-1 text-xs text-white/50">
-                    Text Testudo on iMessage, call the Vapi number, or use the
+                    Text terp4you on iMessage, call the Vapi number, or use the
                     input above.
                   </div>
                 </motion.div>
